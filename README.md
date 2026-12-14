@@ -1,5 +1,5 @@
 # AI-powered Discord bot
-## - Functionalities
+## Functionalities
  - set stock/crypto alerts
  - check prices
  - AI-powered news
