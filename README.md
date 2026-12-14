@@ -18,16 +18,20 @@ keeping the news clean and efficient.
 
 
 ##Displaying stock/crypto price via user entering: /price [ticker]
-<img width="500" height="500" alt="Screenshot 2026-12-14 111025" src="https://github.com/user-attachments/assets/05d3cf66-3c4a-4913-8386-99ce403ff76c" />
+- <img width="406" height="242" alt="Screenshot 2026-12-14 111025" src="https://github.com/user-attachments/assets/58008397-41d4-4121-bf2e-be03c1711e7a" />
+
 
 ##The bot DMs the user if they set a stock/crypto alert
-<img width="500" height="500" alt="Screenshot 2026-12-14 111057" src="https://github.com/user-attachments/assets/93d2fb9a-7f5c-4832-897f-1d6add30a6ae" />
+- <img width="526" height="319" alt="Screenshot 2026-12-14 111057" src="https://github.com/user-attachments/assets/328ef861-6829-4889-8788-e17e70105f64" />
+
 
 ##The User is able to enable the news alerts or disable them while being able to set the importance threshold, polling interval, and the daily AI limit
-<img width="500" height="500" alt="Screenshot 2026-12-14 111031" src="https://github.com/user-attachments/assets/4cdd0180-04f8-4a8b-9091-bf292d55e94b" />
+- <img width="560" height="210" alt="Screenshot 2026-12-14 111031" src="https://github.com/user-attachments/assets/bbb89afc-b51c-42ed-b3fe-89a0e35afcde" />
+
 
 ##Displaying a live news alert filtered and analyzed by AI
-<img width="500" height="500" alt="Screenshot 2026-12-14 111013" src="https://github.com/user-attachments/assets/aefb4ea0-73e2-4c7f-b7bc-e6ba34a96893" />
+- <img width="564" height="434" alt="Screenshot 2026-12-14 111013" src="https://github.com/user-attachments/assets/def65571-c6ab-45ea-87c2-e2d94619b8be" />
+
 
 ##Technologies used for this project 
 Python, Discord.py, OpenAI API, SQLite, Finnhub API, Coindesk RSS, and Alpaca API.
